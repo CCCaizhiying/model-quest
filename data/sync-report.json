@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T15:00:06.308Z",
-  "modelCount": 426,
+  "generatedAt": "2026-11-28T23:20:04.563Z",
+  "modelCount": 405,
   "vendorCount": 28,
   "dragon": {
     "slug": "anthropic--claude-fable-5-2",
@@ -12,50 +12,50 @@
   },
   "coverage": {
     "vendorCount": 28,
-    "modelCount": 426,
-    "eciCoverage": 0.29107981220657275,
-    "sweBenchCoverage": 0.05868544600938967
+    "modelCount": 405,
+    "eciCoverage": 0.29876543209876544,
+    "sweBenchCoverage": 0.06172839506172839
   },
-  "unmatchedEciCount": 75,
+  "unmatchedEciCount": 76,
   "perVendor": [
     {
       "id": "deepseek",
-      "count": 17,
+      "count": 15,
       "flagship": "deepseek--deepseek-flash"
     },
     {
       "id": "alibaba",
-      "count": 55,
+      "count": 53,
       "flagship": "alibaba--qwen4-max"
     },
     {
       "id": "zhipuai",
-      "count": 34,
+      "count": 27,
       "flagship": "zhipuai--glm-5.3"
     },
     {
       "id": "moonshotai",
-      "count": 14,
+      "count": 11,
       "flagship": "moonshotai--kimi-k3.1-pro"
     },
     {
       "id": "minimax",
-      "count": 14,
+      "count": 12,
       "flagship": "minimax--minimax-m3"
     },
     {
       "id": "stepfun",
-      "count": 11,
+      "count": 9,
       "flagship": "stepfun--step-5-preview"
     },
     {
       "id": "volcengine",
-      "count": 9,
+      "count": 10,
       "flagship": "volcengine--doubao-seed-2-1-lite-260915"
     },
     {
       "id": "xiaomi",
-      "count": 8,
+      "count": 6,
       "flagship": "xiaomi--xiaomimimo-mimo-v2.6-flash-mopd"
     },
     {
@@ -70,7 +70,7 @@
     },
     {
       "id": "tencent",
-      "count": 4,
+      "count": 3,
       "flagship": "tencent--tencent-hy4-flash"
     },
     {
@@ -95,7 +95,7 @@
     },
     {
       "id": "meta",
-      "count": 15,
+      "count": 14,
       "flagship": "meta--muse-wonder-1.0"
     },
     {
@@ -106,7 +106,7 @@
     {
       "id": "cohere",
       "count": 19,
-      "flagship": "cohere--north-small-translate-1.0"
+      "flagship": "cohere--north-small-translate-09-2026"
     },
     {
       "id": "ai21",
@@ -161,6 +161,6 @@
   ],
   "warnings": [
     "models.dev 缺少 provider「llama」（门派 meta）",
-    "Epoch 有 75 个 ECI 条目未匹配到本地模型，最高分示例：beam10(150.85)、qwen36max(149.88)、grok4(146.97)、o4mini(145.28)、grok4fast(144.32)、qwen3max(142.45)、o1(141.18)、claude37sonnet(141.02)、o3mini(140.67)、grok3mini(139.86)、grok3(137.49)、qwq32b(136.48)"
+    "Epoch 有 76 个 ECI 条目未匹配到本地模型，最高分示例：beam10(150.85)、qwen36max(149.88)、grok4(146.97)、kimik2thinking(145.47)、o4mini(145.28)、grok4fast(144.32)、qwen3235ba22bthinking(143.27)、qwen3max(142.45)、o1(141.18)、claude37sonnet(141.02)、o3mini(140.67)、grok3mini(139.86)"
   ]
 }
