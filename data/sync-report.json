@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T23:20:04.563Z",
-  "modelCount": 405,
+  "generatedAt": "2026-11-29T05:30:35.490Z",
+  "modelCount": 407,
   "vendorCount": 28,
   "dragon": {
     "slug": "anthropic--claude-fable-5-2",
@@ -12,20 +12,20 @@
   },
   "coverage": {
     "vendorCount": 28,
-    "modelCount": 405,
-    "eciCoverage": 0.29876543209876544,
-    "sweBenchCoverage": 0.06172839506172839
+    "modelCount": 407,
+    "eciCoverage": 0.29975429975429974,
+    "sweBenchCoverage": 0.06142506142506143
   },
-  "unmatchedEciCount": 76,
+  "unmatchedEciCount": 75,
   "perVendor": [
     {
       "id": "deepseek",
-      "count": 15,
+      "count": 16,
       "flagship": "deepseek--deepseek-flash"
     },
     {
       "id": "alibaba",
-      "count": 53,
+      "count": 54,
       "flagship": "alibaba--qwen4-max"
     },
     {
@@ -106,7 +106,7 @@
     {
       "id": "cohere",
       "count": 19,
-      "flagship": "cohere--north-small-translate-09-2026"
+      "flagship": "cohere--north-small-translate-1.0"
     },
     {
       "id": "ai21",
@@ -161,6 +161,6 @@
   ],
   "warnings": [
     "models.dev 缺少 provider「llama」（门派 meta）",
-    "Epoch 有 76 个 ECI 条目未匹配到本地模型，最高分示例：beam10(150.85)、qwen36max(149.88)、grok4(146.97)、kimik2thinking(145.47)、o4mini(145.28)、grok4fast(144.32)、qwen3235ba22bthinking(143.27)、qwen3max(142.45)、o1(141.18)、claude37sonnet(141.02)、o3mini(140.67)、grok3mini(139.86)"
+    "Epoch 有 75 个 ECI 条目未匹配到本地模型，最高分示例：beam10(150.85)、qwen36max(149.88)、grok4(146.97)、kimik2thinking(145.47)、o4mini(145.28)、grok4fast(144.32)、qwen3235ba22bthinking(143.27)、qwen3max(142.45)、o1(141.18)、claude37sonnet(141.02)、o3mini(140.67)、grok3mini(139.86)"
   ]
 }
