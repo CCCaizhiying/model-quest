@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T06:02:21.713Z",
-  "modelCount": 408,
-  "vendorCount": 28,
+  "generatedAt": "2026-12-01T00:57:49.312Z",
+  "modelCount": 411,
+  "vendorCount": 27,
   "dragon": {
     "slug": "anthropic--claude-fable-5-2",
     "name": "Claude Fable 5.2",
@@ -11,10 +11,10 @@
     "since": "2026-11-09"
   },
   "coverage": {
-    "vendorCount": 28,
-    "modelCount": 408,
-    "eciCoverage": 0.29901960784313725,
-    "sweBenchCoverage": 0.061274509803921566
+    "vendorCount": 27,
+    "modelCount": 411,
+    "eciCoverage": 0.2944038929440389,
+    "sweBenchCoverage": 0.06082725060827251
   },
   "unmatchedEciCount": 75,
   "perVendor": [
@@ -25,7 +25,7 @@
     },
     {
       "id": "alibaba",
-      "count": 54,
+      "count": 58,
       "flagship": "alibaba--qwen4-max"
     },
     {
@@ -45,8 +45,8 @@
     },
     {
       "id": "stepfun",
-      "count": 9,
-      "flagship": "stepfun--step-5-preview"
+      "count": 10,
+      "flagship": "stepfun--step-5"
     },
     {
       "id": "volcengine",
@@ -109,11 +109,6 @@
       "flagship": "cohere--north-small-translate-09-2026"
     },
     {
-      "id": "ai21",
-      "count": 2,
-      "flagship": "ai21--jamba-mini"
-    },
-    {
       "id": "perplexity",
       "count": 4,
       "flagship": "perplexity--sonar-deep-research"
@@ -161,6 +156,7 @@
   ],
   "warnings": [
     "models.dev 缺少 provider「llama」（门派 meta）",
+    "models.dev 缺少 provider「ai21」（门派 ai21）",
     "Epoch 有 75 个 ECI 条目未匹配到本地模型，最高分示例：beam10(150.85)、qwen36max(149.88)、grok4(146.97)、kimik2thinking(145.47)、o4mini(145.28)、grok4fast(144.32)、qwen3235ba22bthinking(143.27)、qwen3max(142.45)、o1(141.18)、claude37sonnet(141.02)、o3mini(140.67)、grok3mini(139.86)"
   ]
 }
