@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T00:57:49.312Z",
-  "modelCount": 411,
+  "generatedAt": "2026-12-02T01:08:30.448Z",
+  "modelCount": 402,
   "vendorCount": 27,
   "dragon": {
     "slug": "anthropic--claude-fable-5-2",
@@ -12,9 +12,9 @@
   },
   "coverage": {
     "vendorCount": 27,
-    "modelCount": 411,
-    "eciCoverage": 0.2944038929440389,
-    "sweBenchCoverage": 0.06082725060827251
+    "modelCount": 402,
+    "eciCoverage": 0.29850746268656714,
+    "sweBenchCoverage": 0.06467661691542288
   },
   "unmatchedEciCount": 75,
   "perVendor": [
@@ -25,7 +25,7 @@
     },
     {
       "id": "alibaba",
-      "count": 58,
+      "count": 59,
       "flagship": "alibaba--qwen4-max"
     },
     {
@@ -55,8 +55,8 @@
     },
     {
       "id": "xiaomi",
-      "count": 6,
-      "flagship": "xiaomi--xiaomimimo-mimo-v2.6-flash-mopd"
+      "count": 5,
+      "flagship": "xiaomi--xiaomimimo-mimo-v2.6-pro-rl"
     },
     {
       "id": "sensenova",
@@ -70,7 +70,7 @@
     },
     {
       "id": "tencent",
-      "count": 3,
+      "count": 2,
       "flagship": "tencent--tencent-hy4-flash"
     },
     {
@@ -80,7 +80,7 @@
     },
     {
       "id": "anthropic",
-      "count": 17,
+      "count": 15,
       "flagship": "anthropic--claude-fable-5-2"
     },
     {
@@ -100,13 +100,13 @@
     },
     {
       "id": "mistral",
-      "count": 23,
+      "count": 22,
       "flagship": "mistral--mistral-large-4"
     },
     {
       "id": "cohere",
       "count": 19,
-      "flagship": "cohere--north-small-translate-09-2026"
+      "flagship": "cohere--north-small-translate-1.0"
     },
     {
       "id": "perplexity",
@@ -115,7 +115,7 @@
     },
     {
       "id": "upstage",
-      "count": 5,
+      "count": 2,
       "flagship": "upstage--solar-mini4"
     },
     {
@@ -145,8 +145,8 @@
     },
     {
       "id": "nvidia",
-      "count": 18,
-      "flagship": "nvidia--nvidia-nemotron-3.5-super-vl-120b-a12b"
+      "count": 16,
+      "flagship": "nvidia--nvidia-nemotron-3.5-bolt-e4b"
     },
     {
       "id": "ibm",
