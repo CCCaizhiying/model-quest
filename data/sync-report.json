@@ -1,36 +1,36 @@
 {
-  "generatedAt": "2026-12-02T01:08:30.448Z",
-  "modelCount": 402,
+  "generatedAt": "2026-12-03T06:10:59.234Z",
+  "modelCount": 401,
   "vendorCount": 27,
   "dragon": {
     "slug": "anthropic--claude-fable-5-2",
     "name": "Claude Fable 5.2",
     "vendor": "anthropic",
     "basis": "eci",
-    "eci": 173.16,
+    "eci": 172.87,
     "since": "2026-11-09"
   },
   "coverage": {
     "vendorCount": 27,
-    "modelCount": 402,
-    "eciCoverage": 0.29850746268656714,
-    "sweBenchCoverage": 0.06467661691542288
+    "modelCount": 401,
+    "eciCoverage": 0.30423940149625933,
+    "sweBenchCoverage": 0.06733167082294264
   },
-  "unmatchedEciCount": 75,
+  "unmatchedEciCount": 76,
   "perVendor": [
     {
       "id": "deepseek",
-      "count": 16,
+      "count": 15,
       "flagship": "deepseek--deepseek-flash"
     },
     {
       "id": "alibaba",
-      "count": 59,
+      "count": 60,
       "flagship": "alibaba--qwen4-max"
     },
     {
       "id": "zhipuai",
-      "count": 27,
+      "count": 28,
       "flagship": "zhipuai--glm-5.3"
     },
     {
@@ -55,8 +55,8 @@
     },
     {
       "id": "xiaomi",
-      "count": 5,
-      "flagship": "xiaomi--xiaomimimo-mimo-v2.6-pro-rl"
+      "count": 6,
+      "flagship": "xiaomi--xiaomimimo-mimo-v2.6-flash-mopd"
     },
     {
       "id": "sensenova",
@@ -75,7 +75,7 @@
     },
     {
       "id": "openai",
-      "count": 49,
+      "count": 46,
       "flagship": "openai--gpt-6.2-astra"
     },
     {
@@ -106,7 +106,7 @@
     {
       "id": "cohere",
       "count": 19,
-      "flagship": "cohere--north-small-translate-1.0"
+      "flagship": "cohere--north-small-translate-09-2026"
     },
     {
       "id": "perplexity",
@@ -157,6 +157,6 @@
   "warnings": [
     "models.dev 缺少 provider「llama」（门派 meta）",
     "models.dev 缺少 provider「ai21」（门派 ai21）",
-    "Epoch 有 75 个 ECI 条目未匹配到本地模型，最高分示例：beam10(150.85)、qwen36max(149.88)、grok4(146.97)、kimik2thinking(145.47)、o4mini(145.28)、grok4fast(144.32)、qwen3235ba22bthinking(143.27)、qwen3max(142.45)、o1(141.18)、claude37sonnet(141.02)、o3mini(140.67)、grok3mini(139.86)"
+    "Epoch 有 76 个 ECI 条目未匹配到本地模型，最高分示例：beam10(150.8)、qwen36max(149.79)、grok4(146.89)、doubaoseed18(145.54)、kimik2thinking(145.44)、o4mini(145.24)、grok4fast(144.28)、qwen3235ba22bthinking(143.27)、qwen3max(142.47)、o1(141.17)、claude37sonnet(140.99)、o3mini(140.69)"
   ]
 }
