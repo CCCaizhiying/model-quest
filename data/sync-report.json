@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T20:17:08.696Z",
-  "modelCount": 404,
+  "generatedAt": "2026-12-05T05:56:19.251Z",
+  "modelCount": 405,
   "vendorCount": 27,
   "dragon": {
     "slug": "anthropic--claude-fable-5-2",
@@ -12,9 +12,9 @@
   },
   "coverage": {
     "vendorCount": 27,
-    "modelCount": 404,
-    "eciCoverage": 0.2995049504950495,
-    "sweBenchCoverage": 0.06435643564356436
+    "modelCount": 405,
+    "eciCoverage": 0.3037037037037037,
+    "sweBenchCoverage": 0.06419753086419754
   },
   "unmatchedEciCount": 76,
   "perVendor": [
@@ -80,7 +80,7 @@
     },
     {
       "id": "anthropic",
-      "count": 15,
+      "count": 16,
       "flagship": "anthropic--claude-fable-5-2"
     },
     {
@@ -106,7 +106,7 @@
     {
       "id": "cohere",
       "count": 19,
-      "flagship": "cohere--north-small-translate-1.0"
+      "flagship": "cohere--north-small-translate-09-2026"
     },
     {
       "id": "perplexity",
@@ -126,7 +126,7 @@
     {
       "id": "thinkingmachines",
       "count": 40,
-      "flagship": "thinkingmachines--thinkingmachines-inkling-2-mini"
+      "flagship": "thinkingmachines--thinkingmachines-inkling-2-mini-peft-262144"
     },
     {
       "id": "inception",
