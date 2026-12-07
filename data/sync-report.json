@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:53:33.006Z",
+  "generatedAt": "2026-12-07T06:05:51.397Z",
   "modelCount": 404,
   "vendorCount": 27,
   "dragon": {
@@ -13,8 +13,8 @@
   "coverage": {
     "vendorCount": 27,
     "modelCount": 404,
-    "eciCoverage": 0.297029702970297,
-    "sweBenchCoverage": 0.06683168316831684
+    "eciCoverage": 0.2995049504950495,
+    "sweBenchCoverage": 0.06435643564356436
   },
   "unmatchedEciCount": 76,
   "perVendor": [
@@ -126,7 +126,7 @@
     {
       "id": "thinkingmachines",
       "count": 40,
-      "flagship": "thinkingmachines--thinkingmachines-inkling-2-mini-peft-262144"
+      "flagship": "thinkingmachines--thinkingmachines-inkling-2-mini"
     },
     {
       "id": "inception",
