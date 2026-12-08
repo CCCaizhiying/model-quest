@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:05:51.397Z",
+  "generatedAt": "2026-12-08T01:13:44.189Z",
   "modelCount": 404,
   "vendorCount": 27,
   "dragon": {
@@ -14,13 +14,13 @@
     "vendorCount": 27,
     "modelCount": 404,
     "eciCoverage": 0.2995049504950495,
-    "sweBenchCoverage": 0.06435643564356436
+    "sweBenchCoverage": 0.06188118811881188
   },
   "unmatchedEciCount": 76,
   "perVendor": [
     {
       "id": "deepseek",
-      "count": 15,
+      "count": 16,
       "flagship": "deepseek--deepseek-flash"
     },
     {
@@ -80,7 +80,7 @@
     },
     {
       "id": "anthropic",
-      "count": 15,
+      "count": 14,
       "flagship": "anthropic--claude-fable-5-2"
     },
     {
@@ -106,7 +106,7 @@
     {
       "id": "cohere",
       "count": 19,
-      "flagship": "cohere--north-small-translate-1.0"
+      "flagship": "cohere--north-small-translate-09-2026"
     },
     {
       "id": "perplexity",
