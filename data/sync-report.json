@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T17:38:11.630Z",
-  "modelCount": 406,
+  "generatedAt": "2026-12-09T03:11:34.246Z",
+  "modelCount": 407,
   "vendorCount": 27,
   "dragon": {
     "slug": "anthropic--claude-fable-5-2",
@@ -12,9 +12,9 @@
   },
   "coverage": {
     "vendorCount": 27,
-    "modelCount": 406,
-    "eciCoverage": 0.29802955665024633,
-    "sweBenchCoverage": 0.06403940886699508
+    "modelCount": 407,
+    "eciCoverage": 0.29484029484029484,
+    "sweBenchCoverage": 0.05896805896805897
   },
   "unmatchedEciCount": 76,
   "perVendor": [
@@ -95,7 +95,7 @@
     },
     {
       "id": "meta",
-      "count": 14,
+      "count": 15,
       "flagship": "meta--muse-wonder-1.0"
     },
     {
@@ -126,7 +126,7 @@
     {
       "id": "thinkingmachines",
       "count": 40,
-      "flagship": "thinkingmachines--thinkingmachines-inkling-2-mini"
+      "flagship": "thinkingmachines--thinkingmachines-inkling-2-mini-peft-262144"
     },
     {
       "id": "inception",
