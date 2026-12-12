@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T05:03:01.266Z",
-  "modelCount": 411,
+  "generatedAt": "2026-12-12T21:31:11.708Z",
+  "modelCount": 409,
   "vendorCount": 27,
   "dragon": {
     "slug": "anthropic--claude-fable-5-2",
@@ -12,11 +12,11 @@
   },
   "coverage": {
     "vendorCount": 27,
-    "modelCount": 411,
-    "eciCoverage": 0.30170316301703165,
-    "sweBenchCoverage": 0.06326034063260341
+    "modelCount": 409,
+    "eciCoverage": 0.2860635696821516,
+    "sweBenchCoverage": 0.06356968215158924
   },
-  "unmatchedEciCount": 77,
+  "unmatchedEciCount": 82,
   "perVendor": [
     {
       "id": "deepseek",
@@ -75,12 +75,12 @@
     },
     {
       "id": "openai",
-      "count": 47,
+      "count": 44,
       "flagship": "openai--gpt-6.2-astra"
     },
     {
       "id": "anthropic",
-      "count": 14,
+      "count": 15,
       "flagship": "anthropic--claude-fable-5-2"
     },
     {
@@ -106,7 +106,7 @@
     {
       "id": "cohere",
       "count": 19,
-      "flagship": "cohere--north-small-translate-1.0"
+      "flagship": "cohere--north-small-translate-09-2026"
     },
     {
       "id": "perplexity",
@@ -126,7 +126,7 @@
     {
       "id": "thinkingmachines",
       "count": 44,
-      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small"
+      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small-peft-262144"
     },
     {
       "id": "inception",
@@ -157,6 +157,6 @@
   "warnings": [
     "models.dev 缺少 provider「llama」（门派 meta）",
     "models.dev 缺少 provider「ai21」（门派 ai21）",
-    "Epoch 有 77 个 ECI 条目未匹配到本地模型，最高分示例：amazonergo(157.76)、beam10(151.17)、qwen36max(149.78)、grok4(146.89)、doubaoseed18(145.62)、kimik2thinking(145.52)、o4mini(145.3)、grok4fast(144.27)、qwen3235ba22bthinking(143.32)、qwen3max(142.46)、o1(141.23)、claude37sonnet(141.02)"
+    "Epoch 有 82 个 ECI 条目未匹配到本地模型，最高分示例：amazonergo(157.76)、gpt5pro(151.4)、beam10(151.17)、qwen36max(149.78)、o3pro(147.41)、o3(147.03)、grok4(146.89)、gpt5mini(146.12)、doubaoseed18(145.62)、kimik2thinking(145.52)、o4mini(145.3)、grok4fast(144.27)"
   ]
 }
