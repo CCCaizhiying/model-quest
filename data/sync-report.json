@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-11T08:51:45.175Z",
-  "modelCount": 409,
+  "generatedAt": "2026-12-12T05:03:01.266Z",
+  "modelCount": 411,
   "vendorCount": 27,
   "dragon": {
     "slug": "anthropic--claude-fable-5-2",
     "name": "Claude Fable 5.2",
     "vendor": "anthropic",
     "basis": "eci",
-    "eci": 172.87,
+    "eci": 172.35,
     "since": "2026-11-09"
   },
   "coverage": {
     "vendorCount": 27,
-    "modelCount": 409,
-    "eciCoverage": 0.2982885085574572,
-    "sweBenchCoverage": 0.06356968215158924
+    "modelCount": 411,
+    "eciCoverage": 0.30170316301703165,
+    "sweBenchCoverage": 0.06326034063260341
   },
-  "unmatchedEciCount": 76,
+  "unmatchedEciCount": 77,
   "perVendor": [
     {
       "id": "deepseek",
@@ -75,12 +75,12 @@
     },
     {
       "id": "openai",
-      "count": 46,
+      "count": 47,
       "flagship": "openai--gpt-6.2-astra"
     },
     {
       "id": "anthropic",
-      "count": 15,
+      "count": 14,
       "flagship": "anthropic--claude-fable-5-2"
     },
     {
@@ -106,7 +106,7 @@
     {
       "id": "cohere",
       "count": 19,
-      "flagship": "cohere--north-small-translate-09-2026"
+      "flagship": "cohere--north-small-translate-1.0"
     },
     {
       "id": "perplexity",
@@ -125,8 +125,8 @@
     },
     {
       "id": "thinkingmachines",
-      "count": 42,
-      "flagship": "thinkingmachines--thinkingmachines-inkling-2-mini"
+      "count": 44,
+      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small"
     },
     {
       "id": "inception",
@@ -157,6 +157,6 @@
   "warnings": [
     "models.dev 缺少 provider「llama」（门派 meta）",
     "models.dev 缺少 provider「ai21」（门派 ai21）",
-    "Epoch 有 76 个 ECI 条目未匹配到本地模型，最高分示例：beam10(150.8)、qwen36max(149.79)、grok4(146.89)、doubaoseed18(145.54)、kimik2thinking(145.44)、o4mini(145.24)、grok4fast(144.28)、qwen3235ba22bthinking(143.27)、qwen3max(142.47)、o1(141.17)、claude37sonnet(140.99)、o3mini(140.69)"
+    "Epoch 有 77 个 ECI 条目未匹配到本地模型，最高分示例：amazonergo(157.76)、beam10(151.17)、qwen36max(149.78)、grok4(146.89)、doubaoseed18(145.62)、kimik2thinking(145.52)、o4mini(145.3)、grok4fast(144.27)、qwen3235ba22bthinking(143.32)、qwen3max(142.46)、o1(141.23)、claude37sonnet(141.02)"
   ]
 }
