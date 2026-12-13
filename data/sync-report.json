@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T21:31:11.708Z",
-  "modelCount": 409,
+  "generatedAt": "2026-12-13T11:35:45.745Z",
+  "modelCount": 408,
   "vendorCount": 27,
   "dragon": {
     "slug": "anthropic--claude-fable-5-2",
@@ -12,9 +12,9 @@
   },
   "coverage": {
     "vendorCount": 27,
-    "modelCount": 409,
-    "eciCoverage": 0.2860635696821516,
-    "sweBenchCoverage": 0.06356968215158924
+    "modelCount": 408,
+    "eciCoverage": 0.2916666666666667,
+    "sweBenchCoverage": 0.061274509803921566
   },
   "unmatchedEciCount": 82,
   "perVendor": [
@@ -80,7 +80,7 @@
     },
     {
       "id": "anthropic",
-      "count": 15,
+      "count": 14,
       "flagship": "anthropic--claude-fable-5-2"
     },
     {
