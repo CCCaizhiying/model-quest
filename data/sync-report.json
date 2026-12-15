@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T03:11:35.417Z",
-  "modelCount": 409,
+  "generatedAt": "2026-12-15T00:27:24.356Z",
+  "modelCount": 410,
   "vendorCount": 27,
   "dragon": {
     "slug": "anthropic--claude-fable-5-2",
@@ -12,16 +12,16 @@
   },
   "coverage": {
     "vendorCount": 27,
-    "modelCount": 409,
-    "eciCoverage": 0.293398533007335,
-    "sweBenchCoverage": 0.061124694376528114
+    "modelCount": 410,
+    "eciCoverage": 0.29024390243902437,
+    "sweBenchCoverage": 0.05853658536585366
   },
   "unmatchedEciCount": 82,
   "perVendor": [
     {
       "id": "deepseek",
-      "count": 16,
-      "flagship": "deepseek--deepseek-flash"
+      "count": 17,
+      "flagship": "deepseek--deepseek-ai-deepseek-v4.1-flash-1017"
     },
     {
       "id": "alibaba",
@@ -40,7 +40,7 @@
     },
     {
       "id": "minimax",
-      "count": 13,
+      "count": 14,
       "flagship": "minimax--minimax-m3"
     },
     {
@@ -80,7 +80,7 @@
     },
     {
       "id": "anthropic",
-      "count": 15,
+      "count": 14,
       "flagship": "anthropic--claude-fable-5-2"
     },
     {
@@ -106,7 +106,7 @@
     {
       "id": "cohere",
       "count": 19,
-      "flagship": "cohere--north-small-translate-1.0"
+      "flagship": "cohere--north-small-translate-09-2026"
     },
     {
       "id": "perplexity",
@@ -126,7 +126,7 @@
     {
       "id": "thinkingmachines",
       "count": 44,
-      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small-peft-262144"
+      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small"
     },
     {
       "id": "inception",
