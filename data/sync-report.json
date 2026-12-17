@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T23:44:36.306Z",
-  "modelCount": 412,
+  "generatedAt": "2026-12-17T04:36:11.644Z",
+  "modelCount": 413,
   "vendorCount": 27,
   "dragon": {
     "slug": "openai--gpt-6.3-astra",
@@ -12,9 +12,9 @@
   },
   "coverage": {
     "vendorCount": 27,
-    "modelCount": 412,
-    "eciCoverage": 0.28640776699029125,
-    "sweBenchCoverage": 0.05825242718446602
+    "modelCount": 413,
+    "eciCoverage": 0.29055690072639223,
+    "sweBenchCoverage": 0.05811138014527845
   },
   "unmatchedEciCount": 83,
   "perVendor": [
@@ -80,7 +80,7 @@
     },
     {
       "id": "anthropic",
-      "count": 14,
+      "count": 15,
       "flagship": "anthropic--claude-fable-5-2"
     },
     {
@@ -106,7 +106,7 @@
     {
       "id": "cohere",
       "count": 19,
-      "flagship": "cohere--north-small-translate-09-2026"
+      "flagship": "cohere--north-small-translate-1.0"
     },
     {
       "id": "perplexity",
@@ -141,7 +141,7 @@
     {
       "id": "sakana",
       "count": 5,
-      "flagship": "sakana--fugu-max"
+      "flagship": "sakana--fugu-max-v2.0"
     },
     {
       "id": "nvidia",
