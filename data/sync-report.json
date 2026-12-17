@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T12:20:25.873Z",
-  "modelCount": 413,
+  "generatedAt": "2026-12-17T21:45:48.227Z",
+  "modelCount": 410,
   "vendorCount": 27,
   "dragon": {
     "slug": "openai--gpt-6.3-astra",
@@ -12,9 +12,9 @@
   },
   "coverage": {
     "vendorCount": 27,
-    "modelCount": 413,
-    "eciCoverage": 0.288135593220339,
-    "sweBenchCoverage": 0.06053268765133172
+    "modelCount": 410,
+    "eciCoverage": 0.28780487804878047,
+    "sweBenchCoverage": 0.05853658536585366
   },
   "unmatchedEciCount": 83,
   "perVendor": [
@@ -60,8 +60,8 @@
     },
     {
       "id": "sensenova",
-      "count": 1,
-      "flagship": "sensenova--sensenova-6.8-flash-lite"
+      "count": 2,
+      "flagship": "sensenova--sensenova-6.9-flash"
     },
     {
       "id": "longcat",
@@ -80,7 +80,7 @@
     },
     {
       "id": "anthropic",
-      "count": 15,
+      "count": 14,
       "flagship": "anthropic--claude-fable-5-2"
     },
     {
@@ -95,7 +95,7 @@
     },
     {
       "id": "meta",
-      "count": 15,
+      "count": 13,
       "flagship": "meta--muse-wonder-1.0"
     },
     {
@@ -106,7 +106,7 @@
     {
       "id": "cohere",
       "count": 19,
-      "flagship": "cohere--north-small-translate-09-2026"
+      "flagship": "cohere--north-small-translate-1.0"
     },
     {
       "id": "perplexity",
@@ -141,11 +141,11 @@
     {
       "id": "sakana",
       "count": 5,
-      "flagship": "sakana--fugu-max"
+      "flagship": "sakana--fugu-max-v2.0"
     },
     {
       "id": "nvidia",
-      "count": 16,
+      "count": 15,
       "flagship": "nvidia--nvidia-nemotron-3-ultra-550b-a55b"
     },
     {
