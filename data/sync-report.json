@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T17:29:51.068Z",
-  "modelCount": 414,
+  "generatedAt": "2026-12-18T21:34:12.326Z",
+  "modelCount": 417,
   "vendorCount": 27,
   "dragon": {
     "slug": "openai--gpt-6.3-astra",
@@ -12,9 +12,9 @@
   },
   "coverage": {
     "vendorCount": 27,
-    "modelCount": 414,
-    "eciCoverage": 0.28502415458937197,
-    "sweBenchCoverage": 0.05555555555555555
+    "modelCount": 417,
+    "eciCoverage": 0.290167865707434,
+    "sweBenchCoverage": 0.05755395683453238
   },
   "unmatchedEciCount": 83,
   "perVendor": [
@@ -65,8 +65,8 @@
     },
     {
       "id": "longcat",
-      "count": 2,
-      "flagship": "longcat--longcat-2.5"
+      "count": 3,
+      "flagship": "longcat--longcat-2.6-flash-preview"
     },
     {
       "id": "tencent",
@@ -80,12 +80,12 @@
     },
     {
       "id": "anthropic",
-      "count": 14,
+      "count": 15,
       "flagship": "anthropic--claude-fable-5-2"
     },
     {
       "id": "google",
-      "count": 42,
+      "count": 43,
       "flagship": "google--gemini-4-neon"
     },
     {
@@ -106,7 +106,7 @@
     {
       "id": "cohere",
       "count": 19,
-      "flagship": "cohere--north-small-translate-1.0"
+      "flagship": "cohere--north-small-translate-09-2026"
     },
     {
       "id": "perplexity",
@@ -126,7 +126,7 @@
     {
       "id": "thinkingmachines",
       "count": 44,
-      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small-peft-262144"
+      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small-peft-262144-serving"
     },
     {
       "id": "inception",
@@ -141,7 +141,7 @@
     {
       "id": "sakana",
       "count": 5,
-      "flagship": "sakana--fugu-max"
+      "flagship": "sakana--fugu-max-v2.0"
     },
     {
       "id": "nvidia",
