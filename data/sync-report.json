@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:28:10.353Z",
+  "generatedAt": "2026-12-19T16:29:44.420Z",
   "modelCount": 418,
   "vendorCount": 27,
   "dragon": {
@@ -13,7 +13,7 @@
   "coverage": {
     "vendorCount": 27,
     "modelCount": 418,
-    "eciCoverage": 0.291866028708134,
+    "eciCoverage": 0.284688995215311,
     "sweBenchCoverage": 0.05980861244019139
   },
   "unmatchedEciCount": 83,
@@ -106,7 +106,7 @@
     {
       "id": "cohere",
       "count": 19,
-      "flagship": "cohere--north-small-translate-09-2026"
+      "flagship": "cohere--north-small-translate-1.0"
     },
     {
       "id": "perplexity",
@@ -126,7 +126,7 @@
     {
       "id": "thinkingmachines",
       "count": 44,
-      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small-peft-262144-serving"
+      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small"
     },
     {
       "id": "inception",
