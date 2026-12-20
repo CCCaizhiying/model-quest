@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:47:52.714Z",
+  "generatedAt": "2026-12-20T21:03:54.721Z",
   "modelCount": 414,
   "vendorCount": 27,
   "dragon": {
@@ -13,7 +13,7 @@
   "coverage": {
     "vendorCount": 27,
     "modelCount": 414,
-    "eciCoverage": 0.2898550724637681,
+    "eciCoverage": 0.28743961352657005,
     "sweBenchCoverage": 0.057971014492753624
   },
   "unmatchedEciCount": 83,
@@ -141,7 +141,7 @@
     {
       "id": "sakana",
       "count": 5,
-      "flagship": "sakana--fugu-max-v2.0"
+      "flagship": "sakana--fugu-max"
     },
     {
       "id": "nvidia",
