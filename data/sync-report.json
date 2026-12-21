@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T21:03:54.721Z",
-  "modelCount": 414,
+  "generatedAt": "2026-12-21T03:53:28.539Z",
+  "modelCount": 413,
   "vendorCount": 27,
   "dragon": {
     "slug": "openai--gpt-6.3-astra",
@@ -12,9 +12,9 @@
   },
   "coverage": {
     "vendorCount": 27,
-    "modelCount": 414,
-    "eciCoverage": 0.28743961352657005,
-    "sweBenchCoverage": 0.057971014492753624
+    "modelCount": 413,
+    "eciCoverage": 0.288135593220339,
+    "sweBenchCoverage": 0.05811138014527845
   },
   "unmatchedEciCount": 83,
   "perVendor": [
@@ -80,7 +80,7 @@
     },
     {
       "id": "anthropic",
-      "count": 15,
+      "count": 14,
       "flagship": "anthropic--claude-fable-5-2"
     },
     {
@@ -106,7 +106,7 @@
     {
       "id": "cohere",
       "count": 19,
-      "flagship": "cohere--north-small-translate-09-2026"
+      "flagship": "cohere--north-small-translate-1.0"
     },
     {
       "id": "perplexity",
@@ -126,7 +126,7 @@
     {
       "id": "thinkingmachines",
       "count": 44,
-      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small-peft-262144-serving"
+      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small"
     },
     {
       "id": "inception",
