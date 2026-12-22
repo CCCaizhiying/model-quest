@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-21T14:10:47.464Z",
-  "modelCount": 414,
+  "generatedAt": "2026-12-22T00:01:35.421Z",
+  "modelCount": 415,
   "vendorCount": 27,
   "dragon": {
     "slug": "openai--gpt-6.3-astra",
     "name": "GPT-6.3 Astra",
     "vendor": "openai",
     "basis": "eci",
-    "eci": 174.7,
+    "eci": 174.75,
     "since": "2026-12-11"
   },
   "coverage": {
     "vendorCount": 27,
-    "modelCount": 414,
-    "eciCoverage": 0.2898550724637681,
-    "sweBenchCoverage": 0.06038647342995169
+    "modelCount": 415,
+    "eciCoverage": 0.30120481927710846,
+    "sweBenchCoverage": 0.060240963855421686
   },
-  "unmatchedEciCount": 83,
+  "unmatchedEciCount": 90,
   "perVendor": [
     {
       "id": "deepseek",
@@ -51,7 +51,7 @@
     {
       "id": "volcengine",
       "count": 12,
-      "flagship": "volcengine--doubao-seed-2-2-turbo-261215"
+      "flagship": "volcengine--doubao-seed-2-0-pro-260215"
     },
     {
       "id": "xiaomi",
@@ -80,7 +80,7 @@
     },
     {
       "id": "anthropic",
-      "count": 15,
+      "count": 16,
       "flagship": "anthropic--claude-fable-5-2"
     },
     {
@@ -106,7 +106,7 @@
     {
       "id": "cohere",
       "count": 19,
-      "flagship": "cohere--north-small-translate-09-2026"
+      "flagship": "cohere--north-small-translate-1.0"
     },
     {
       "id": "perplexity",
@@ -126,7 +126,7 @@
     {
       "id": "thinkingmachines",
       "count": 44,
-      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small-peft-262144"
+      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small"
     },
     {
       "id": "inception",
@@ -157,6 +157,6 @@
   "warnings": [
     "models.dev 缺少 provider「llama」（门派 meta）",
     "models.dev 缺少 provider「ai21」（门派 ai21）",
-    "Epoch 有 83 个 ECI 条目未匹配到本地模型，最高分示例：amazonergo(157.17)、gpt5pro(151.34)、beam10(151)、qwen36max(149.78)、o3pro(147.38)、o3(147.01)、grok4(146.88)、gpt5mini(146.1)、doubaoseed18(145.77)、kimik2thinking(145.54)、o4mini(145.29)、grok4fast(144.22)"
+    "Epoch 有 90 个 ECI 条目未匹配到本地模型，最高分示例：gptada(177.39)、amazonergo(157.21)、museglimmer15(156.34)、museglimmer15int4(154.73)、gpt5pro(151.48)、beam10(150.91)、qwen36max(149.21)、o3pro(147.32)、o3(146.9)、grok4(146.59)、gpt5mini(145.85)、kimik2thinking(145.77)"
   ]
 }
