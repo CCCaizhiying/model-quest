@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:01:35.421Z",
+  "generatedAt": "2026-12-22T13:27:50.768Z",
   "modelCount": 415,
   "vendorCount": 27,
   "dragon": {
@@ -106,7 +106,7 @@
     {
       "id": "cohere",
       "count": 19,
-      "flagship": "cohere--north-small-translate-1.0"
+      "flagship": "cohere--north-small-translate-09-2026"
     },
     {
       "id": "perplexity",
@@ -126,7 +126,7 @@
     {
       "id": "thinkingmachines",
       "count": 44,
-      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small"
+      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small-peft-262144"
     },
     {
       "id": "inception",
