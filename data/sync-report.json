@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-23T04:43:40.245Z",
-  "modelCount": 415,
+  "generatedAt": "2026-12-23T13:03:57.672Z",
+  "modelCount": 417,
   "vendorCount": 27,
   "dragon": {
-    "slug": "openai--gpt-6.3-astra",
-    "name": "GPT-6.3 Astra",
-    "vendor": "openai",
+    "slug": "anthropic--claude-opus-5-6",
+    "name": "Claude Opus 5.6",
+    "vendor": "anthropic",
     "basis": "eci",
-    "eci": 174.75,
-    "since": "2026-12-11"
+    "eci": 174.7,
+    "since": "2026-12-21"
   },
   "coverage": {
     "vendorCount": 27,
-    "modelCount": 415,
-    "eciCoverage": 0.3060240963855422,
-    "sweBenchCoverage": 0.060240963855421686
+    "modelCount": 417,
+    "eciCoverage": 0.30935251798561153,
+    "sweBenchCoverage": 0.06235011990407674
   },
   "unmatchedEciCount": 90,
   "perVendor": [
@@ -80,8 +80,8 @@
     },
     {
       "id": "anthropic",
-      "count": 16,
-      "flagship": "anthropic--claude-fable-5-2"
+      "count": 18,
+      "flagship": "anthropic--claude-opus-5-6"
     },
     {
       "id": "google",
@@ -126,7 +126,7 @@
     {
       "id": "thinkingmachines",
       "count": 44,
-      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small-peft-262144-serving"
+      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small-peft-262144"
     },
     {
       "id": "inception",
@@ -157,6 +157,6 @@
   "warnings": [
     "models.dev 缺少 provider「llama」（门派 meta）",
     "models.dev 缺少 provider「ai21」（门派 ai21）",
-    "Epoch 有 90 个 ECI 条目未匹配到本地模型，最高分示例：gptada(177.39)、amazonergo(157.21)、museglimmer15(156.34)、museglimmer15int4(154.73)、gpt5pro(151.48)、beam10(150.91)、qwen36max(149.21)、o3pro(147.32)、o3(146.9)、grok4(146.59)、gpt5mini(145.85)、kimik2thinking(145.77)"
+    "Epoch 有 90 个 ECI 条目未匹配到本地模型，最高分示例：gptada(177.25)、amazonergo(157.22)、museglimmer15(156.81)、museglimmer15int4(154.76)、gpt5pro(151.48)、beam10(150.88)、qwen36max(149.23)、o3pro(147.32)、o3(146.89)、grok4(146.56)、gpt5mini(145.87)、kimik2thinking(145.79)"
   ]
 }
