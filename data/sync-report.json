@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:12:30.574Z",
+  "generatedAt": "2026-12-24T22:28:25.558Z",
   "modelCount": 418,
   "vendorCount": 27,
   "dragon": {
@@ -13,8 +13,8 @@
   "coverage": {
     "vendorCount": 27,
     "modelCount": 418,
-    "eciCoverage": 0.30861244019138756,
-    "sweBenchCoverage": 0.05980861244019139
+    "eciCoverage": 0.31100478468899523,
+    "sweBenchCoverage": 0.05741626794258373
   },
   "unmatchedEciCount": 90,
   "perVendor": [
@@ -70,7 +70,7 @@
     },
     {
       "id": "tencent",
-      "count": 2,
+      "count": 3,
       "flagship": "tencent--tencent-hy4"
     },
     {
@@ -80,7 +80,7 @@
     },
     {
       "id": "anthropic",
-      "count": 18,
+      "count": 17,
       "flagship": "anthropic--claude-opus-5-6"
     },
     {
@@ -106,7 +106,7 @@
     {
       "id": "cohere",
       "count": 19,
-      "flagship": "cohere--north-small-translate-09-2026"
+      "flagship": "cohere--north-small-translate-1.0"
     },
     {
       "id": "perplexity",
@@ -141,7 +141,7 @@
     {
       "id": "sakana",
       "count": 5,
-      "flagship": "sakana--fugu-max"
+      "flagship": "sakana--fugu-max-v2.0"
     },
     {
       "id": "nvidia",
