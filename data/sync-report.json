@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T04:34:16.969Z",
-  "modelCount": 418,
+  "generatedAt": "2026-12-25T13:00:43.733Z",
+  "modelCount": 419,
   "vendorCount": 27,
   "dragon": {
     "slug": "anthropic--claude-opus-5-6",
@@ -12,9 +12,9 @@
   },
   "coverage": {
     "vendorCount": 27,
-    "modelCount": 418,
-    "eciCoverage": 0.30861244019138756,
-    "sweBenchCoverage": 0.05980861244019139
+    "modelCount": 419,
+    "eciCoverage": 0.3054892601431981,
+    "sweBenchCoverage": 0.059665871121718374
   },
   "unmatchedEciCount": 90,
   "perVendor": [
@@ -80,7 +80,7 @@
     },
     {
       "id": "anthropic",
-      "count": 17,
+      "count": 18,
       "flagship": "anthropic--claude-opus-5-6"
     },
     {
@@ -126,7 +126,7 @@
     {
       "id": "thinkingmachines",
       "count": 44,
-      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small-peft-262144"
+      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small-peft-262144-serving"
     },
     {
       "id": "inception",
