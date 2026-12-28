@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T21:52:21.732Z",
-  "modelCount": 419,
+  "generatedAt": "2026-12-28T04:42:07.472Z",
+  "modelCount": 417,
   "vendorCount": 27,
   "dragon": {
     "slug": "anthropic--claude-opus-5-6",
@@ -12,9 +12,9 @@
   },
   "coverage": {
     "vendorCount": 27,
-    "modelCount": 419,
-    "eciCoverage": 0.3126491646778043,
-    "sweBenchCoverage": 0.06205250596658711
+    "modelCount": 417,
+    "eciCoverage": 0.3069544364508393,
+    "sweBenchCoverage": 0.05995203836930456
   },
   "unmatchedEciCount": 90,
   "perVendor": [
@@ -80,7 +80,7 @@
     },
     {
       "id": "anthropic",
-      "count": 18,
+      "count": 16,
       "flagship": "anthropic--claude-opus-5-6"
     },
     {
@@ -141,7 +141,7 @@
     {
       "id": "sakana",
       "count": 5,
-      "flagship": "sakana--fugu-max-v2.0"
+      "flagship": "sakana--fugu-max"
     },
     {
       "id": "nvidia",
