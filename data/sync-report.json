@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T04:56:38.504Z",
+  "generatedAt": "2026-12-31T13:52:29.456Z",
   "modelCount": 418,
   "vendorCount": 27,
   "dragon": {
@@ -13,8 +13,8 @@
   "coverage": {
     "vendorCount": 27,
     "modelCount": 418,
-    "eciCoverage": 0.3181818181818182,
-    "sweBenchCoverage": 0.05502392344497608
+    "eciCoverage": 0.31100478468899523,
+    "sweBenchCoverage": 0.05980861244019139
   },
   "unmatchedEciCount": 90,
   "perVendor": [
@@ -126,7 +126,7 @@
     {
       "id": "thinkingmachines",
       "count": 44,
-      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small-peft-262144-serving"
+      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small"
     },
     {
       "id": "inception",
@@ -141,7 +141,7 @@
     {
       "id": "sakana",
       "count": 5,
-      "flagship": "sakana--fugu-max"
+      "flagship": "sakana--fugu-max-v2.0"
     },
     {
       "id": "nvidia",
