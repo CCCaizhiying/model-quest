@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T13:52:29.456Z",
-  "modelCount": 418,
+  "generatedAt": "2026-12-31T23:08:17.344Z",
+  "modelCount": 416,
   "vendorCount": 27,
   "dragon": {
     "slug": "anthropic--claude-opus-5-6",
@@ -12,9 +12,9 @@
   },
   "coverage": {
     "vendorCount": 27,
-    "modelCount": 418,
-    "eciCoverage": 0.31100478468899523,
-    "sweBenchCoverage": 0.05980861244019139
+    "modelCount": 416,
+    "eciCoverage": 0.31971153846153844,
+    "sweBenchCoverage": 0.0625
   },
   "unmatchedEciCount": 90,
   "perVendor": [
@@ -35,7 +35,7 @@
     },
     {
       "id": "moonshotai",
-      "count": 12,
+      "count": 9,
       "flagship": "moonshotai--kimi-k3.1-pro"
     },
     {
@@ -80,7 +80,7 @@
     },
     {
       "id": "anthropic",
-      "count": 17,
+      "count": 18,
       "flagship": "anthropic--claude-opus-5-6"
     },
     {
@@ -126,7 +126,7 @@
     {
       "id": "thinkingmachines",
       "count": 44,
-      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small"
+      "flagship": "thinkingmachines--thinkingmachines-inkling-2-small-peft-262144"
     },
     {
       "id": "inception",
@@ -141,7 +141,7 @@
     {
       "id": "sakana",
       "count": 5,
-      "flagship": "sakana--fugu-max-v2.0"
+      "flagship": "sakana--fugu-max"
     },
     {
       "id": "nvidia",
