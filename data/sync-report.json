@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T05:17:31.717Z",
-  "modelCount": 414,
+  "generatedAt": "2027-01-01T14:28:35.656Z",
+  "modelCount": 415,
   "vendorCount": 27,
   "dragon": {
     "slug": "anthropic--claude-opus-5-6",
@@ -12,9 +12,9 @@
   },
   "coverage": {
     "vendorCount": 27,
-    "modelCount": 414,
-    "eciCoverage": 0.3188405797101449,
-    "sweBenchCoverage": 0.05555555555555555
+    "modelCount": 415,
+    "eciCoverage": 0.3132530120481928,
+    "sweBenchCoverage": 0.05783132530120482
   },
   "unmatchedEciCount": 90,
   "perVendor": [
@@ -80,7 +80,7 @@
     },
     {
       "id": "anthropic",
-      "count": 16,
+      "count": 17,
       "flagship": "anthropic--claude-opus-5-6"
     },
     {
@@ -106,7 +106,7 @@
     {
       "id": "cohere",
       "count": 19,
-      "flagship": "cohere--north-small-translate-09-2026"
+      "flagship": "cohere--north-small-translate-1.0"
     },
     {
       "id": "perplexity",
