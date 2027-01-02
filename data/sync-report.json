@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T23:14:11.582Z",
-  "modelCount": 414,
+  "generatedAt": "2027-01-02T04:47:20.923Z",
+  "modelCount": 416,
   "vendorCount": 27,
   "dragon": {
     "slug": "anthropic--claude-opus-5-6",
@@ -12,9 +12,9 @@
   },
   "coverage": {
     "vendorCount": 27,
-    "modelCount": 414,
-    "eciCoverage": 0.3188405797101449,
-    "sweBenchCoverage": 0.057971014492753624
+    "modelCount": 416,
+    "eciCoverage": 0.31009615384615385,
+    "sweBenchCoverage": 0.0625
   },
   "unmatchedEciCount": 90,
   "perVendor": [
@@ -80,7 +80,7 @@
     },
     {
       "id": "anthropic",
-      "count": 16,
+      "count": 18,
       "flagship": "anthropic--claude-opus-5-6"
     },
     {
@@ -106,7 +106,7 @@
     {
       "id": "cohere",
       "count": 19,
-      "flagship": "cohere--north-small-translate-09-2026"
+      "flagship": "cohere--north-small-translate-1.0"
     },
     {
       "id": "perplexity",
@@ -141,7 +141,7 @@
     {
       "id": "sakana",
       "count": 5,
-      "flagship": "sakana--fugu-max-v2.0"
+      "flagship": "sakana--fugu-max"
     },
     {
       "id": "nvidia",
