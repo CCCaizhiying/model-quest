@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:47:20.923Z",
+  "generatedAt": "2027-01-02T12:58:56.145Z",
   "modelCount": 416,
   "vendorCount": 27,
   "dragon": {
@@ -13,8 +13,8 @@
   "coverage": {
     "vendorCount": 27,
     "modelCount": 416,
-    "eciCoverage": 0.31009615384615385,
-    "sweBenchCoverage": 0.0625
+    "eciCoverage": 0.3125,
+    "sweBenchCoverage": 0.06009615384615385
   },
   "unmatchedEciCount": 90,
   "perVendor": [
@@ -106,7 +106,7 @@
     {
       "id": "cohere",
       "count": 19,
-      "flagship": "cohere--north-small-translate-1.0"
+      "flagship": "cohere--north-small-translate-09-2026"
     },
     {
       "id": "perplexity",
